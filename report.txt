@@ -1,0 +1,222 @@
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: System Idle Process
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: 
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: smss.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: ctfmon.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: csrss.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: wininit.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: csrss.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: LsaIso.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: python3.13.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: fontdrvhost.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: fontdrvhost.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: ProtonVPN.Client.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: HPPrintScanDoctorService.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: dwm.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: chrome.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: NVIDIA Overlay.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: OmenCap.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: NVDisplay.Container.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: hp-one-agent-service.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: amdfendrsr.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: atiesrxx.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: pet.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: Code.exe
+[2026-03-01 12:40:47] [High] Suspicious Execution Path: Code.exe running from C:\Users\KMSD\AppData\Local\Programs\Microsoft VS Code\Code.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: atieclxx.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: MemCompression
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: NetworkCap.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: AppHelperCap.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: DiagsCap.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: SysInfoCap.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: Code.exe
+[2026-03-01 12:40:47] [High] Suspicious Execution Path: Code.exe running from C:\Users\KMSD\AppData\Local\Programs\Microsoft VS Code\Code.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: NVDisplay.Container.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: spoolsv.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: conhost.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: SDXHelper.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: ETDService.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: HPCommRecovery.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: servicehost.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: OfficeClickToRun.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: MpDefenderCoreService.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: nvcontainer.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: SECOMN64.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: RtkAudUService64.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: NVIDIA Overlay.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: MsMpEng.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: UlaaUpdateAssistant.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: conhost.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: conhost.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: uihost.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: dllhost.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: dllhost.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: dasHost.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: splunkd.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: backgroundTaskHost.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: conhost.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: unsecapp.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: AMDRSSrcExt.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: WmiPrvSE.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: BridgeCommunication.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: ETDCtrl.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: WmiPrvSE.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: nvcontainer.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: Code.exe
+[2026-03-01 12:40:47] [High] Suspicious Execution Path: Code.exe running from C:\Users\KMSD\AppData\Local\Programs\Microsoft VS Code\Code.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: splunk-supervisor.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: taskhostw.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: NgcIso.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: ChatGPT.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: gamingservicesnet.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: nvcontainer.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: gamingservices.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: RtkAudUService64.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: wlanext.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: AggregatorHost.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: sihost.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: SECOCL64.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: nvcontainer.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: NisSrv.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: taskhostw.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: OmenInstallMonitor.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: OverlayHelper.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: SystemOptimizer.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: CrossDeviceResume.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: ProtonVPNService.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: StartMenuExperienceHost.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: SearchHost.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: splunk-spotlight.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: RuntimeBroker.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: Widgets.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: ShellExperienceHost.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: unsecapp.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: SearchIndexer.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: UserOOBEBroker.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedge.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: Code.exe
+[2026-03-01 12:40:47] [High] Suspicious Execution Path: Code.exe running from C:\Users\KMSD\AppData\Local\Programs\Microsoft VS Code\Code.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: NVIDIA Overlay.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: chrome.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: browserhost.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: chrome.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: nvsphelper64.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: NVIDIA Overlay.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: agent-manager.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: chrome.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: SystemSettings.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: NVIDIA Overlay.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: SecurityHealthService.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: ChatGPT.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: chrome.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: ApplicationFrameHost.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: TextInputHost.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: ChatGPT.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: dasHost.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: crashpad_handler.exe
+[2026-03-01 12:40:47] [High] Suspicious Execution Path: crashpad_handler.exe running from C:\Users\KMSD\AppData\Local\Google\Google\latest\crashpad_handler.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: OmenCommandCenterBackground.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: SecurityHealthSystray.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: ChatGPT.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: google.exe
+[2026-03-01 12:40:47] [High] Suspicious Execution Path: google.exe running from C:\Users\KMSD\AppData\Local\Google\Google\latest\google.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: chrome.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: chrome.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: RadeonSoftware.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: WhatsApp.Root.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: cncmd.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: AMDRSServ.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: chrome.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: RuntimeBroker.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: chrome.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: PhoneExperienceHost.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: Code.exe
+[2026-03-01 12:40:47] [High] Suspicious Execution Path: Code.exe running from C:\Users\KMSD\AppData\Local\Programs\Microsoft VS Code\Code.exe
+[2026-03-01 12:40:47] [High] High-Risk Process Running: cmd.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: mongod-8.0.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: chrome.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: RuntimeBroker.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: Code.exe
+[2026-03-01 12:40:47] [High] Suspicious Execution Path: Code.exe running from C:\Users\KMSD\AppData\Local\Programs\Microsoft VS Code\Code.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: OneDrive.Sync.Service.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: WidgetService.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: splunkd.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: identity.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: ipc_broker.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedgewebview2.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: GooglePlayGamesServices.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: RuntimeBroker.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: dllhost.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: crashpad_handler.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: chrome.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: AppActions.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: ChatGPT.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: chrome.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: chrome.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: Code.exe
+[2026-03-01 12:40:47] [High] Suspicious Execution Path: Code.exe running from C:\Users\KMSD\AppData\Local\Programs\Microsoft VS Code\Code.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: conhost.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: Code.exe
+[2026-03-01 12:40:47] [High] Suspicious Execution Path: Code.exe running from C:\Users\KMSD\AppData\Local\Programs\Microsoft VS Code\Code.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: Code.exe
+[2026-03-01 12:40:47] [High] Suspicious Execution Path: Code.exe running from C:\Users\KMSD\AppData\Local\Programs\Microsoft VS Code\Code.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: chrome.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: Code.exe
+[2026-03-01 12:40:47] [High] Suspicious Execution Path: Code.exe running from C:\Users\KMSD\AppData\Local\Programs\Microsoft VS Code\Code.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedge.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedge.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: chrome.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: obs64.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: chrome.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedge.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedge.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: audiodg.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedge.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: ShellHost.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: Code.exe
+[2026-03-01 12:40:47] [High] Suspicious Execution Path: Code.exe running from C:\Users\KMSD\AppData\Local\Programs\Microsoft VS Code\Code.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: msedge.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: conhost.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: backgroundTaskHost.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: conhost.exe
+[2026-03-01 12:40:47] [High] High-Risk Process Running: powershell.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: Code.exe
+[2026-03-01 12:40:47] [High] Suspicious Execution Path: Code.exe running from C:\Users\KMSD\AppData\Local\Programs\Microsoft VS Code\Code.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: Code.exe
+[2026-03-01 12:40:47] [High] Suspicious Execution Path: Code.exe running from C:\Users\KMSD\AppData\Local\Programs\Microsoft VS Code\Code.exe
+[2026-03-01 12:40:47] [High] High-Risk Process Running: powershell.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: conhost.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: obs-ffmpeg-mux.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: smartscreen.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: pet.exe
+[2026-03-01 12:40:47] [Medium] Unknown Process Detected: python.exe
+[2026-03-01 12:40:47] [High] Suspicious Execution Path: python.exe running from C:\Users\KMSD\AppData\Local\Programs\Python\Python310\python.exe
